@@ -1,0 +1,4 @@
+- To detect changes in the environment of rooms using different sensors.
+- To develop plug and play device control techniques to manage home appliances.
+- To optimize energy consumption to increase the efficiency of the household.
+- To design a central processing hub for management of modules and execution of control algorithms.
